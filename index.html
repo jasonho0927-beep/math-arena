@@ -2441,9 +2441,11 @@
     if (!document.getElementById('home-screen').classList.contains('active')) { homeAnimId = null; return; }
     var w = window.innerWidth, h = window.innerHeight, time = now / 1000;
     drawHogwartsBackdrop(homeCtx, w, h, time, false);
-    var sc = Math.min(1.65, Math.max(0.85, h / 460)), fy = h * 0.77 - 36 * sc;
-    drawHeroSprite(homeCtx, w * 0.21, fy, sc, HEROES[config.heroes[0]], 0, { energy: 0 }, time);
-    drawHeroSprite(homeCtx, w * 0.79, fy, sc, HEROES[config.heroes[1]], 1, { energy: 0 }, time);
+    var sc = Math.min(1.65, Math.max(0.85, h / 460));
+    var ringY = h * 0.76 + (h * 0.24) * 0.42;
+    var fy = ringY - 46 * sc;
+    drawHeroSprite(homeCtx, w * 0.22, fy, sc, HEROES[config.heroes[0]], 0, { energy: 0 }, time);
+    drawHeroSprite(homeCtx, w * 0.78, fy, sc, HEROES[config.heroes[1]], 1, { energy: 0 }, time);
     homeAnimId = requestAnimationFrame(renderHome);
   }
 
@@ -2492,7 +2494,9 @@
     if (vfx.shake > 0) arenaCtx.translate((Math.random()-0.5)*vfx.shake, (Math.random()-0.5)*vfx.shake);
     drawHogwartsBackdrop(arenaCtx, w, h, time, battle.fever);
 
-    var scale = Math.min(1.32, Math.max(0.72, h / 215)), p1X = w * 0.22, p2X = w * 0.78, fy = h * 0.74 - 18 * scale;
+    var scale = Math.min(1.32, Math.max(0.72, h / 215)), p1X = w * 0.22, p2X = w * 0.78;
+    var ringY = h * 0.76 + (h * 0.24) * 0.42;
+    var fy = ringY - 46 * scale;
     drawHeroSprite(arenaCtx, p1X, fy, scale, battle.heroes[0], 0, battle.players[0], time);
     drawHeroSprite(arenaCtx, p2X, fy, scale, battle.heroes[1], 1, battle.players[1], time);
 
