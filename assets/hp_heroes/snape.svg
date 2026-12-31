@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <defs>
+    <radialGradient id="s_skin" cx="45%" cy="38%" r="60%"><stop offset="0%" stop-color="#fdf4ec"/><stop offset="100%" stop-color="#e5c8b8"/></radialGradient>
+    <linearGradient id="s_cloak" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#312e47"/><stop offset="100%" stop-color="#11101b"/></linearGradient>
+    <radialGradient id="s_glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fff"/><stop offset="45%" stop-color="#c084fc" stop-opacity="0.85"/><stop offset="100%" stop-color="#7e22ce" stop-opacity="0"/></radialGradient>
+  </defs>
+  <!-- Dramatic Billowing Cape -->
+  <path d="M74 152 C42 178, 30 212, 34 236 L210 236 C214 210, 198 176, 174 152 Z" fill="#1e1b2e" stroke="#2a1916" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- High-Collared Black Potions Cloak -->
+  <path d="M84 154 L168 154 L178 236 L74 236 Z" fill="url(#s_cloak)" stroke="#2a1916" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Row of Neat Silver Buttons -->
+  <g fill="#94a3b8"><circle cx="126" cy="176" r="3"/><circle cx="126" cy="190" r="3"/><circle cx="126" cy="204" r="3"/><circle cx="126" cy="218" r="3"/></g>
+  <!-- High Dramatic Collar -->
+  <path d="M78 140 L98 164 L126 154 L154 164 L174 140 L158 144 L126 146 L94 144 Z" fill="#1e1b2e" stroke="#2a1916" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Bubbling Glowing Potion Flask (Left) -->
+  <g transform="translate(26,158)">
+    <circle cx="24" cy="36" r="18" fill="#10b981" stroke="#2a1916" stroke-width="4"/>
+    <path d="M18 18 L18 8 L30 8 L30 18" fill="#d1fae5" stroke="#2a1916" stroke-width="3.5"/>
+    <circle cx="20" cy="32" r="4" fill="#a7f3d0"/>
+    <circle cx="24" cy="0" r="5" fill="#c084fc" opacity="0.85"/>
+    <circle cx="34" cy="-8" r="3.5" fill="#34d399" opacity="0.85"/>
+  </g>
+  <!-- Right Arm + Wand -->
+  <path d="M164 166 C182 168, 194 156, 200 144" fill="none" stroke="url(#s_cloak)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M164 166 C182 168, 194 156, 200 144" fill="none" stroke="#2a1916" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="198" y1="142" x2="238" y2="96" stroke="#1e1b2e" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="198" cy="146" r="9.5" fill="url(#s_skin)" stroke="#2a1916" stroke-width="3.5"/>
+  <circle cx="238" cy="94" r="22" fill="url(#s_glow)"/>
+  <path d='M238 80 L242.2 89.8 L252 94 L242.2 98.2 L238 108 L233.8 98.2 L224 94 L233.8 89.8 Z' fill='#f5d0fe'/>
+  <!-- Sleek Black Shoulder-Length Hair Back -->
+  <path d="M62 96 C58 134, 62 162, 78 166 L174 166 C190 162, 194 134, 190 96 C192 50, 166 28, 126 28 C86 28, 60 50, 62 96 Z" fill="#181822" stroke="#2a1916" stroke-width="4.5"/>
+  <!-- Head -->
+  <ellipse cx="126" cy="98" rx="48" ry="48" fill="url(#s_skin)" stroke="#2a1916" stroke-width="4.5"/>
+  <!-- Serious Sharp Dark Eyes & Eyebrows -->
+  <path d="M90 88 L116 94 M162 88 L136 94" stroke="#181822" stroke-width="4.5" stroke-linecap="round"/>
+  <ellipse cx="104" cy="104" rx="9" ry="10" fill="#181822"/><circle cx="101" cy="100" r="3.2" fill="#fff"/>
+  <ellipse cx="148" cy="104" rx="9" ry="10" fill="#181822"/><circle cx="145" cy="100" r="3.2" fill="#fff"/>
+  <!-- Stern Professor Expression -->
+  <path d="M116 126 Q126 122 136 126" fill="none" stroke="#473335" stroke-width="3.8" stroke-linecap="round"/>
+  <!-- Iconic Center-Parted Curtain Hair -->
+  <path d="M72 140 C66 102, 72 52, 126 42 C104 62, 92 96, 86 144 Z" fill="#181822" stroke="#2a1916" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M180 140 C186 102, 180 52, 126 42 C148 62, 160 96, 166 144 Z" fill="#181822" stroke="#2a1916" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M94 52 Q126 40 158 52" fill="none" stroke="#4b5563" stroke-width="4.5" stroke-linecap="round" opacity="0.65"/>
+</svg>

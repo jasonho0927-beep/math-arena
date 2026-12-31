@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <defs>
+    <radialGradient id="l_skin" cx="45%" cy="38%" r="60%"><stop offset="0%" stop-color="#fff5eb"/><stop offset="100%" stop-color="#f7d1ba"/></radialGradient>
+    <linearGradient id="l_hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fef9c3"/><stop offset="60%" stop-color="#fde047"/><stop offset="100%" stop-color="#eab308"/></linearGradient>
+    <linearGradient id="l_robe" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2563eb"/><stop offset="100%" stop-color="#1e3a8a"/></linearGradient>
+    <radialGradient id="l_glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fff"/><stop offset="50%" stop-color="#e879f9" stop-opacity="0.8"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <!-- Flowing Wavy Blonde Hair Back -->
+  <path d="M56 102 C44 150, 50 202, 74 222 L178 222 C202 202, 208 150, 196 102 C198 54, 170 28, 126 28 C82 28, 54 54, 56 102 Z" fill="url(#l_hair)" stroke="#2a1916" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Shoes -->
+  <ellipse cx="104" cy="236" rx="15" ry="8.5" fill="#1e3a8a" stroke="#2a1916" stroke-width="4"/>
+  <ellipse cx="148" cy="236" rx="15" ry="8.5" fill="#1e3a8a" stroke="#2a1916" stroke-width="4"/>
+  <!-- Ravenclaw Robe -->
+  <path d="M88 158 C78 188, 74 216, 78 232 L174 232 C178 216, 174 188, 164 158 Z" fill="url(#l_robe)" stroke="#2a1916" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M114 158 L138 158 L134 228 L118 228 Z" fill="#e0f2fe"/>
+  <!-- Right Arm + Wand -->
+  <path d="M162 168 C182 168, 194 156, 200 144" fill="none" stroke="url(#l_robe)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M162 168 C182 168, 194 156, 200 144" fill="none" stroke="#2a1916" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="198" y1="142" x2="236" y2="98" stroke="#9a6b4c" stroke-width="6.5" stroke-linecap="round"/>
+  <circle cx="198" cy="145" r="9.5" fill="url(#l_skin)" stroke="#2a1916" stroke-width="3.5"/>
+  <circle cx="236" cy="96" r="22" fill="url(#l_glow)"/>
+  <path d='M236 82 L240.2 91.8 L250 96 L240.2 100.2 L236 110 L231.8 100.2 L222 96 L231.8 91.8 Z' fill='#ffffff'/>
+  <path d='M216 67 L218.1 71.9 L223 74 L218.1 76.1 L216 81 L213.9 76.1 L209 74 L213.9 71.9 Z' fill='#f472b6'/>
+  <!-- Ravenclaw Blue & Bronze Scarf -->
+  <rect x="88" y="145" width="76" height="22" rx="11" fill="#1d4ed8" stroke="#2a1916" stroke-width="4.5"/>
+  <path d="M106 147 L106 165 M126 147 L126 165 M146 147 L146 165" stroke="#d97706" stroke-width="7"/>
+  <rect x="88" y="145" width="76" height="22" rx="11" fill="none" stroke="#2a1916" stroke-width="4.5"/>
+  <!-- Cute Radish Earrings! -->
+  <circle cx="67" cy="128" r="8" fill="#fb7185" stroke="#2a1916" stroke-width="3"/>
+  <path d="M67 118 L63 111 M67 118 L71 111" stroke="#22c55e" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="185" cy="128" r="8" fill="#fb7185" stroke="#2a1916" stroke-width="3"/>
+  <path d="M185 118 L181 111 M185 118 L189 111" stroke="#22c55e" stroke-width="3" stroke-linecap="round"/>
+  <!-- Head -->
+  <ellipse cx="126" cy="98" rx="54" ry="50" fill="url(#l_skin)" stroke="#2a1916" stroke-width="4.5"/>
+  <!-- Dreamy Smile -->
+  <path d="M116 124 Q126 132 136 124" fill="none" stroke="#7c3a44" stroke-width="3.8" stroke-linecap="round"/>
+  <!-- Front Blonde Hair -->
+  <path d="M72 96 C74 58, 98 40, 126 40 C154 40, 178 58, 180 96 C166 74, 146 66, 126 60 C106 66, 86 74, 72 96 Z" fill="url(#l_hair)" stroke="#2a1916" stroke-width="4.5"/>
+  <!-- Iconic Quirky Pink & Teal Spectrespecs Glasses! -->
+  <path d="M78 102 L86 84 L104 80 L122 92 L118 114 L96 120 Z" fill="rgba(56,189,248,0.5)" stroke="#ec4899" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M174 102 L166 84 L148 80 L130 92 L134 114 L156 120 Z" fill="rgba(244,114,182,0.5)" stroke="#06b6d4" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="120" y1="98" x2="132" y2="98" stroke="#facc15" stroke-width="5"/>
+  <!-- Eyes Behind Spectrespecs -->
+  <circle cx="102" cy="102" r="7" fill="#0f172a"/><circle cx="99" cy="99" r="3" fill="#fff"/>
+  <circle cx="150" cy="102" r="7" fill="#0f172a"/><circle cx="147" cy="99" r="3" fill="#fff"/>
+</svg>

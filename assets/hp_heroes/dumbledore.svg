@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <defs>
+    <radialGradient id="d_skin" cx="45%" cy="38%" r="60%"><stop offset="0%" stop-color="#fff0e2"/><stop offset="100%" stop-color="#f2c4a6"/></radialGradient>
+    <linearGradient id="d_robe" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6d4aff"/><stop offset="60%" stop-color="#4338ca"/><stop offset="100%" stop-color="#2e1065"/></linearGradient>
+    <linearGradient id="d_beard" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="100%" stop-color="#cbd5e1"/></linearGradient>
+    <radialGradient id="d_glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fff"/><stop offset="45%" stop-color="#fde047" stop-opacity="0.9"/><stop offset="100%" stop-color="#f97316" stop-opacity="0"/></radialGradient>
+  </defs>
+  <!-- Majestic Starry Wizard Robe -->
+  <path d="M84 156 C70 190, 64 218, 68 238 L184 238 C188 218, 182 190, 168 156 Z" fill="url(#d_robe)" stroke="#2a1916" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M82 226 L170 226" stroke="#f7c948" stroke-width="5" stroke-linecap="round"/>
+  <path d='M92 191 L94.1 195.9 L99 198 L94.1 200.1 L92 205 L89.9 200.1 L85 198 L89.9 195.9 Z' fill='#fde047'/>
+  <path d='M162 197 L164.1 201.9 L169 204 L164.1 206.1 L162 211 L159.9 206.1 L155 204 L159.9 201.9 Z' fill='#fde047'/>
+  <!-- Right Arm + Elder Wand -->
+  <path d="M164 166 C184 168, 194 156, 200 144" fill="none" stroke="url(#d_robe)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M164 166 C184 168, 194 156, 200 144" fill="none" stroke="#2a1916" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="196" y1="142" x2="238" y2="96" stroke="#5c4033" stroke-width="7.5" stroke-linecap="round"/>
+  <circle cx="208" cy="129" r="4" fill="#5c4033" stroke="#2a1916" stroke-width="2"/>
+  <circle cx="220" cy="116" r="4" fill="#5c4033" stroke="#2a1916" stroke-width="2"/>
+  <circle cx="196" cy="146" r="9.5" fill="url(#d_skin)" stroke="#2a1916" stroke-width="3.5"/>
+  <circle cx="238" cy="94" r="24" fill="url(#d_glow)"/>
+  <path d='M238 78 L242.8 89.2 L254 94 L242.8 98.8 L238 110 L233.2 98.8 L222 94 L233.2 89.2 Z' fill='#fffce0'/>
+  <!-- Long Flowing Silver Hair Back -->
+  <path d="M68 100 C60 132, 64 168, 82 182 L170 182 C188 168, 192 132, 184 100 Z" fill="url(#d_beard)" stroke="#2a1916" stroke-width="4.5"/>
+  <!-- Head -->
+  <ellipse cx="126" cy="108" rx="50" ry="44" fill="url(#d_skin)" stroke="#2a1916" stroke-width="4.5"/>
+  <!-- Twinkling Blue Eyes -->
+  <circle cx="106" cy="106" r="8.5" fill="#1d4ed8"/>
+  <circle cx="106" cy="106" r="4.5" fill="#0f172a"/>
+  <circle cx="103" cy="103" r="3" fill="#fff"/>
+  <circle cx="146" cy="106" r="8.5" fill="#1d4ed8"/>
+  <circle cx="146" cy="106" r="4.5" fill="#0f172a"/>
+  <circle cx="143" cy="103" r="3" fill="#fff"/>
+  <!-- Half-Moon Spectacles -->
+  <path d="M90 107 A16 14 0 0 0 122 107 Z" fill="rgba(255,255,255,0.28)" stroke="#d97706" stroke-width="3.5"/>
+  <path d="M130 107 A16 14 0 0 0 162 107 Z" fill="rgba(255,255,255,0.28)" stroke="#d97706" stroke-width="3.5"/>
+  <line x1="122" y1="107" x2="130" y2="107" stroke="#d97706" stroke-width="3.5"/>
+  <!-- Long Majestic Silver Beard + Gold Ribbon Tie -->
+  <path d="M84 126 C84 166, 98 206, 126 226 C154 206, 168 166, 168 126 C152 138, 138 134, 126 128 C114 134, 100 138, 84 126 Z" fill="url(#d_beard)" stroke="#2a1916" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Mustache -->
+  <path d="M98 128 Q112 118 126 128 Q140 118 154 128 Q140 142 126 134 Q112 142 98 128 Z" fill="#ffffff" stroke="#2a1916" stroke-width="3.5"/>
+  <rect x="115" y="196" width="22" height="9" rx="4" fill="#f59e0b" stroke="#2a1916" stroke-width="3"/>
+  <!-- Pointed Starry Wizard Hat -->
+  <ellipse cx="126" cy="74" rx="74" ry="17" fill="url(#d_robe)" stroke="#2a1916" stroke-width="4.5"/>
+  <path d="M78 72 C84 36, 104 12, 140 8 C132 28, 158 46, 174 72 Z" fill="url(#d_robe)" stroke="#2a1916" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M82 69 Q126 58 170 69" fill="none" stroke="#f7c948" stroke-width="6" stroke-linecap="round"/>
+  <path d='M120 29 L122.7 35.3 L129 38 L122.7 40.7 L120 47 L117.3 40.7 L111 38 L117.3 35.3 Z' fill='#fde047'/>
+  <path d='M146 46 L147.8 50.2 L152 52 L147.8 53.8 L146 58 L144.2 53.8 L140 52 L144.2 50.2 Z' fill='#fde047'/>
+  <path d='M100 49 L101.5 52.5 L105 54 L101.5 55.5 L100 59 L98.5 55.5 L95 54 L98.5 52.5 Z' fill='#fde047'/>
+</svg>

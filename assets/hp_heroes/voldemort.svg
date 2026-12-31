@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <defs>
+    <radialGradient id="v_skin" cx="45%" cy="35%" r="65%"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#cbd5e1"/></radialGradient>
+    <linearGradient id="v_robe" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1e293b"/><stop offset="60%" stop-color="#0f172a"/><stop offset="100%" stop-color="#022c22"/></linearGradient>
+    <radialGradient id="v_glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff"/><stop offset="40%" stop-color="#4ade80" stop-opacity="0.95"/><stop offset="100%" stop-color="#059669" stop-opacity="0"/></radialGradient>
+  </defs>
+  <!-- Dramatic Swirling Emerald Dark Aura -->
+  <circle cx="126" cy="144" r="96" fill="url(#v_glow)" opacity="0.28"/>
+  <!-- Flowing Dark Cloak -->
+  <path d="M72 152 C44 182, 34 214, 38 238 L214 238 C218 214, 206 182, 178 152 Z" fill="url(#v_robe)" stroke="#0f172a" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M88 156 L164 156 L172 236 L80 236 Z" fill="#0f172a" stroke="#10b981" stroke-width="3.5"/>
+  <!-- High Emerald-Lined Collar -->
+  <path d="M68 118 L94 162 L126 150 L158 162 L184 118 L160 132 L126 138 L92 132 Z" fill="#064e3b" stroke="#0f172a" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Right Arm + Bone-White Wand + Emerald Lightning! -->
+  <path d="M164 166 C182 168, 194 156, 200 144" fill="none" stroke="#0f172a" stroke-width="20" stroke-linecap="round"/>
+  <line x1="198" y1="142" x2="238" y2="96" stroke="#f1f5f9" stroke-width="7" stroke-linecap="round"/>
+  <line x1="198" y1="142" x2="238" y2="96" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="198" cy="146" r="9.5" fill="url(#v_skin)" stroke="#0f172a" stroke-width="3.5"/>
+  <circle cx="238" cy="94" r="24" fill="url(#v_glow)"/>
+  <path d='M238 78 L242.8 89.2 L254 94 L242.8 98.8 L238 110 L233.2 98.8 L222 94 L233.2 89.2 Z' fill='#dcfce7'/>
+  <path d='M214 62 L216.4 67.6 L222 70 L216.4 72.4 L214 78 L211.6 72.4 L206 70 L211.6 67.6 Z' fill='#4ade80'/>
+  <!-- Chibi Moonlit Pale Head -->
+  <ellipse cx="126" cy="92" rx="52" ry="50" fill="url(#v_skin)" stroke="#1e293b" stroke-width="4.5"/>
+  <path d="M98 54 Q126 44 154 54" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+  <!-- Dramatic Glowing Crimson-Gold Eyes -->
+  <path d="M88 84 L116 92 M164 84 L136 92" stroke="#1e293b" stroke-width="4.5" stroke-linecap="round"/>
+  <ellipse cx="104" cy="100" rx="11" ry="9" fill="#dc2626" stroke="#1e293b" stroke-width="3"/>
+  <ellipse cx="104" cy="100" rx="4" ry="7" fill="#fef08a"/>
+  <ellipse cx="148" cy="100" rx="11" ry="9" fill="#dc2626" stroke="#1e293b" stroke-width="3"/>
+  <ellipse cx="148" cy="100" rx="4" ry="7" fill="#fef08a"/>
+  <!-- Iconic Tiny Slit Nostrils & Mischievous Grin -->
+  <line x1="122" y1="110" x2="124" y2="115" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="130" y1="110" x2="128" y2="115" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M112 124 Q126 132 140 124" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
+</svg>
