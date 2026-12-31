@@ -592,8 +592,8 @@
     flex-shrink: 0;
   }
   .hero-big-emo {
-    width: 48px;
-    height: 48px;
+    width: 62px;
+    height: 62px;
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -601,6 +601,15 @@
     font-size: 28px;
     border: 2.5px solid var(--gold);
     flex-shrink: 0;
+    overflow: hidden;
+    background: radial-gradient(circle, rgba(255,255,255,0.16), rgba(10,16,38,0.85));
+  }
+  .hero-big-emo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 15%;
+    display: block;
   }
   .hero-meta-name { font-size: 16px; font-weight: 900; }
   .hero-meta-en { font-size: 11px; font-weight: 800; color: var(--gold); letter-spacing: 1px; margin-left: 5px; }
@@ -631,7 +640,7 @@
     align-content: start;
   }
   .hbtn {
-    padding: 8px 4px;
+    padding: 6px 4px 7px;
     border-radius: 11px;
     background: rgba(255, 255, 255, 0.06);
     border: 2px solid transparent;
@@ -639,10 +648,23 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 2px;
+    gap: 3px;
   }
-  .hbtn .hemo { font-size: 24px; line-height: 1.1; }
-  .hbtn .hname { font-size: 11.5px; font-weight: 800; }
+  .hbtn .hemo {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+  }
+  .hbtn .hemo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.5));
+  }
+  .hbtn .hname { font-size: 12px; font-weight: 800; }
   .hbtn.sel-0 { background: rgba(255, 107, 61, 0.25); border-color: var(--p1); }
   .hbtn.sel-1 { background: rgba(36, 182, 255, 0.25); border-color: var(--p2); }
 
@@ -684,7 +706,21 @@
   }
   .camp-node:disabled { opacity: 0.42; cursor: not-allowed; filter: grayscale(0.7); }
   .camp-num { font-size: 12px; font-weight: 900; color: var(--gold); letter-spacing: 0.5px; }
-  .camp-emo { font-size: 32px; line-height: 1.1; }
+  .camp-emo {
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    line-height: 1.1;
+  }
+  .camp-emo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.55));
+  }
   .camp-title { font-size: 13.5px; font-weight: 900; }
   .camp-stars { font-size: 15px; letter-spacing: 2px; color: var(--gold); }
 
@@ -738,15 +774,23 @@
   .hud-side.p2 { flex-direction: row-reverse; }
 
   .hud-avatar {
-    width: 52px;
-    height: 52px;
+    width: 54px;
+    height: 54px;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 30px;
     flex-shrink: 0;
-    box-shadow: 0 0 14px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    box-shadow: 0 0 14px rgba(0, 0, 0, 0.55);
+  }
+  .hud-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 12%;
+    display: block;
   }
   .hud-side.p1 .hud-avatar { border: 3px solid var(--p1); background: radial-gradient(circle, #4f1d14, #1c0c0a); }
   .hud-side.p2 .hud-avatar { border: 3px solid var(--p2); background: radial-gradient(circle, #123e66, #091a2e); }
@@ -1244,7 +1288,20 @@
   .btn-secondary { padding: 10px 16px; border-radius: 11px; background: rgba(255, 255, 255, 0.14); color: #fff; font-size: 14px; font-weight: 800; }
 
   .victory-hero { text-align: center; }
-  .victory-trophy { font-size: 50px; line-height: 1; }
+  .victory-trophy {
+    height: 92px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    line-height: 1;
+  }
+  .victory-trophy img {
+    height: 92px;
+    width: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 6px 14px rgba(247, 190, 56, 0.55));
+  }
   .victory-stars { font-size: 32px; color: var(--gold); letter-spacing: 6px; margin: 4px 0; }
   .victory-title { font-size: clamp(24px, 3.2vw, 36px); font-weight: 900; color: var(--gold); margin: 4px 0 0; }
   .victory-sub { color: var(--muted); font-size: 14px; margin-top: 3px; }
@@ -1299,7 +1356,7 @@
     <div class="home-center">
       <div class="home-logo-en">MATH ARENA 2.0</div>
       <h1 class="home-logo-zh">數學擂台</h1>
-      <div class="home-tagline">4 大學院 · 16 位英雄 · 雙向看圖學數學</div>
+      <div class="home-tagline">3 大學院 · 12 位 3D 英雄 · 雙向看圖學數學</div>
 
       <div class="home-actions">
         <div class="home-main-btns">
@@ -1777,36 +1834,59 @@
   'use strict';
 
   /* =========================================================
-     1. 4 ACADEMIES · 16 ORIGINAL HEROES
+     1. 3 ACADEMIES · 12 3D HEROES + IMAGE ASSET CACHE
      ========================================================= */
+  var ASSET_URLS = {
+    bg: 'assets/arena-bg.jpg',
+    lion: 'assets/heroes/lion.png',
+    fox: 'assets/heroes/fox.png',
+    dragon: 'assets/heroes/dragon.png',
+    chef: 'assets/heroes/chef.png',
+    peng: 'assets/heroes/peng.png',
+    bear: 'assets/heroes/bear.png',
+    whale: 'assets/heroes/whale.png',
+    cone: 'assets/heroes/cone.png',
+    shiba: 'assets/heroes/shiba.png',
+    cat: 'assets/heroes/cat.png',
+    owl: 'assets/heroes/owl.png',
+    bot: 'assets/heroes/bot.png'
+  };
+
+  var IMG_CACHE = {};
+  function preloadAssets() {
+    for (var k in ASSET_URLS) {
+      if (!ASSET_URLS.hasOwnProperty(k)) continue;
+      (function (key, src) {
+        var img = new Image();
+        img.src = src;
+        IMG_CACHE[key] = img;
+      })(k, ASSET_URLS[k]);
+    }
+  }
+  preloadAssets();
+
   var ACADEMIES = [
-    { id: 'fire',   name: '🔥 烈焰學院', color: '#ff6b3d' },
-    { id: 'ice',    name: '❄️ 冰霜學院', color: '#38d9ff' },
-    { id: 'bolt',   name: '⚡ 雷霆學院', color: '#ffd23f' },
-    { id: 'forest', name: '🌿 森林學院', color: '#2ee58d' }
+    { id: 'fire', name: '🔥 烈焰學院', color: '#ff6b3d' },
+    { id: 'ice',  name: '❄️ 冰霜學院', color: '#38d9ff' },
+    { id: 'bolt', name: '⚡ 雷霆學院', color: '#ffd23f' }
   ];
 
   var HEROES = [
-    // Fire
+    // Fire (0-3)
     { id: 'lion',   acad: 'fire', name: '烈焰小獅', en: 'LEO',    emoji: '🦁', ult: '烈焰超新星', ultEn: 'SOLAR NOVA',     quote: '算術之火，燃盡全場！', body: '#ff8a3d', trim: '#d9381e', belly: '#ffe6b3', accent: '#ffd23f', proj: '#ff5e1a', glow: '#ffe066', shape: 'lion' },
     { id: 'fox',    acad: 'fire', name: '赤焰小狐', en: 'BLAZE',  emoji: '🦊', ult: '九尾火舞',   ultEn: 'FOX FLARE',      quote: '心算速度比火還快！',   body: '#f26430', trim: '#ffffff', belly: '#fff2e0', accent: '#ffba42', proj: '#ff4824', glow: '#ffd670', shape: 'ears' },
     { id: 'dragon', acad: 'fire', name: '龍炎騎士', en: 'DRACO',  emoji: '🐉', ult: '蒼穹龍息',   ultEn: 'DRAGON BREATH',  quote: '乘除奧義，一擊必殺！', body: '#e63946', trim: '#ffb703', belly: '#ffe5a3', accent: '#ff9f1c', proj: '#ff3b30', glow: '#ffe066', shape: 'horn' },
     { id: 'chef',   acad: 'fire', name: '爆炒椒椒', en: 'PEPPER', emoji: '🌶️', ult: '爆炒火焰山', ultEn: 'WOK INFERNO',    quote: '這題熱騰騰出爐啦！',   body: '#ff6b4a', trim: '#ffffff', belly: '#fff4e6', accent: '#ffbe0b', proj: '#ff7024', glow: '#fff08a', shape: 'chef' },
-    // Ice
+    // Ice (4-7)
     { id: 'peng',   acad: 'ice',  name: '冰晶企鵝', en: 'PIP',    emoji: '🐧', ult: '極凍暴風雪', ultEn: 'ARCTIC STORM',   quote: '冷靜心算，絕不出錯！', body: '#2d589c', trim: '#ff5a79', belly: '#eef7ff', accent: '#7df9ff', proj: '#4ce8ff', glow: '#ffffff', shape: 'bird' },
     { id: 'bear',   acad: 'ice',  name: '雪球白熊', en: 'FROST',  emoji: '🐻‍❄️', ult: '冰河千槍',   ultEn: 'GLACIER LANCE',  quote: '零下百度的精準度！',   body: '#e6f4ff', trim: '#2998ff', belly: '#ffffff', accent: '#6be5ff', proj: '#29b6ff', glow: '#e0fbff', shape: 'round' },
     { id: 'whale',  acad: 'ice',  name: '浪花海豚', en: 'WAVE',   emoji: '🐳', ult: '深海巨浪',   ultEn: 'TIDAL SURGE',    quote: '乘風破浪解開難題！',   body: '#329dff', trim: '#9ef0ff', belly: '#ebf8ff', accent: '#ffd23f', proj: '#1cb5ff', glow: '#c4f6ff', shape: 'round' },
     { id: 'cone',   acad: 'ice',  name: '甜筒法師', en: 'CONE',   emoji: '🍦', ult: '霜糖彗星',   ultEn: 'FROST COMET',    quote: '數學像雪糕一樣甜！',   body: '#88d4ff', trim: '#ff85b3', belly: '#fff5fa', accent: '#fff07c', proj: '#75e6ff', glow: '#ffffff', shape: 'hat' },
-    // Bolt
+    // Bolt (8-11)
     { id: 'shiba',  acad: 'bolt', name: '閃電柴犬', en: 'BOLT',   emoji: '🐶', ult: '雷霆十萬伏', ultEn: 'THUNDER VOLT',   quote: '閃電出招，搶佔先機！', body: '#f5b841', trim: '#ffffff', belly: '#fff5d6', accent: '#38d9ff', proj: '#ffd93d', glow: '#ffffff', shape: 'ears' },
     { id: 'cat',    acad: 'bolt', name: '電音喵星', en: 'SPARK',  emoji: '🐱', ult: '音速重低音', ultEn: 'SONIC PULSE',    quote: '跟著節拍秒殺題目！',   body: '#ffd166', trim: '#7b2cbf', belly: '#fff8e3', accent: '#00f5d4', proj: '#ffe047', glow: '#c7ffff', shape: 'ears' },
     { id: 'owl',    acad: 'bolt', name: '雷鳴博士', en: 'VOLT',   emoji: '🦉', ult: '智慧天雷',   ultEn: 'GENIUS STRIKE',  quote: '萬能公式全在腦裡！',   body: '#6366f1', trim: '#ffd23f', belly: '#e0e7ff', accent: '#38bdf8', proj: '#a5b4fc', glow: '#fef08a', shape: 'bird' },
-    { id: 'bot',    acad: 'bolt', name: '星航機甲', en: 'ORBIT',  emoji: '🤖', ult: '星際衝擊',   ultEn: 'ORBIT IMPACT',   quote: '繞地球一圈再撞過來！', body: '#64748b', trim: '#38bdf8', belly: '#e2e8f0', accent: '#facc15', proj: '#38d9ff', glow: '#fff59d', shape: 'visor' },
-    // Forest
-    { id: 'panda',  acad: 'forest', name: '功夫熊貓', en: 'BAO',    emoji: '🐼', ult: '無影算術掌', ultEn: 'BAMBOO PALM',    quote: '以柔克剛，穩拿滿分！', body: '#f7f9fc', trim: '#1f2433', belly: '#ffffff', accent: '#2ee58d', proj: '#2ee58d', glow: '#c4ffe1', shape: 'panda' },
-    { id: 'bunny',  acad: 'forest', name: '幸運草兔', en: 'CLOVER', emoji: '🐰', ult: '四葉星光雨', ultEn: 'CLOVER SHOWER',  quote: '輕快跳躍連擊不斷！',   body: '#fff0f6', trim: '#ff7aa2', belly: '#ffffff', accent: '#2ee58d', proj: '#4df59c', glow: '#fff7ad', shape: 'bunny' },
-    { id: 'turtle', acad: 'forest', name: '磐石龜仙', en: 'TERRA',  emoji: '🐢', ult: '大地守護陣', ultEn: 'GAIA SHIELD',    quote: '一步一腳印最穩陣！',   body: '#2bb673', trim: '#156b43', belly: '#e9f7b5', accent: '#ffd23f', proj: '#3ae374', glow: '#d8ffb8', shape: 'round' },
-    { id: 'bee',    acad: 'forest', name: '疾風小蜜', en: 'BREEZE', emoji: '🐝', ult: '旋風蜂群箭', ultEn: 'WIND BARRAGE',   quote: '嗡嗡嗡，三秒答完！',   body: '#ffca28', trim: '#232020', belly: '#fff8c7', accent: '#7df9ff', proj: '#ffe642', glow: '#ffffff', shape: 'horn' }
+    { id: 'bot',    acad: 'bolt', name: '星航機甲', en: 'ORBIT',  emoji: '🤖', ult: '星際衝擊',   ultEn: 'ORBIT IMPACT',   quote: '繞地球一圈再撞過來！', body: '#64748b', trim: '#38bdf8', belly: '#e2e8f0', accent: '#facc15', proj: '#38d9ff', glow: '#fff59d', shape: 'visor' }
   ];
 
   var AI_TIERS = [
@@ -1839,23 +1919,23 @@
   // 30 Solo Campaign Stages (1-15 Lower Primary, 16-30 Upper Primary)
   var CAMPAIGN = [
     // Lower 1-15
-    { id: 1,  track: 'lower', stageId: 'p1_addsub',      title: '20以內暖身',   heroIdx: 13, aiIdx: 0, hp: 1000 },
+    { id: 1,  track: 'lower', stageId: 'p1_addsub',      title: '20以內暖身',   heroIdx: 7,  aiIdx: 0, hp: 1000 },
     { id: 2,  track: 'lower', stageId: 'p1_addsub',      title: '進退位試煉',   heroIdx: 4,  aiIdx: 0, hp: 1200 },
-    { id: 3,  track: 'lower', stageId: 'p2_addsub',      title: '百內加減戰',   heroIdx: 14, aiIdx: 1, hp: 1300 },
-    { id: 4,  track: 'lower', stageId: 'p2_addsub',      title: '心算小高手',   heroIdx: 7,  aiIdx: 1, hp: 1400 },
+    { id: 3,  track: 'lower', stageId: 'p2_addsub',      title: '百內加減戰',   heroIdx: 6,  aiIdx: 1, hp: 1300 },
+    { id: 4,  track: 'lower', stageId: 'p2_addsub',      title: '心算小高手',   heroIdx: 9,  aiIdx: 1, hp: 1400 },
     { id: 5,  track: 'lower', stageId: 'p23_time_money', title: '時鐘魔王關',   heroIdx: 3,  aiIdx: 1, hp: 1600, boss: true },
     { id: 6,  track: 'lower', stageId: 'p2_mul',         title: '九九乘法門',   heroIdx: 8,  aiIdx: 1, hp: 1400 },
     { id: 7,  track: 'lower', stageId: 'p2_mul',         title: '乘法神射手',   heroIdx: 1,  aiIdx: 2, hp: 1500 },
-    { id: 8,  track: 'lower', stageId: 'p23_time_money', title: '小小收銀員',   heroIdx: 9,  aiIdx: 2, hp: 1500 },
+    { id: 8,  track: 'lower', stageId: 'p23_time_money', title: '小小收銀員',   heroIdx: 7,  aiIdx: 2, hp: 1500 },
     { id: 9,  track: 'lower', stageId: 'p3_muldiv',      title: '除法大冒險',   heroIdx: 6,  aiIdx: 2, hp: 1600 },
-    { id: 10, track: 'lower', stageId: 'p3_muldiv',      title: '乘除守門王',   heroIdx: 12, aiIdx: 2, hp: 1800, boss: true },
+    { id: 10, track: 'lower', stageId: 'p3_muldiv',      title: '乘除守門王',   heroIdx: 5,  aiIdx: 2, hp: 1800, boss: true },
     { id: 11, track: 'lower', stageId: 'p23_time_money', title: '時間魔法師',   heroIdx: 10, aiIdx: 2, hp: 1700 },
-    { id: 12, track: 'lower', stageId: 'lower_mix',      title: '低年級精英賽', heroIdx: 5,  aiIdx: 3, hp: 1800 },
-    { id: 13, track: 'lower', stageId: 'lower_mix',      title: '極速心算道場', heroIdx: 15, aiIdx: 3, hp: 1900 },
+    { id: 12, track: 'lower', stageId: 'lower_mix',      title: '低年級精英賽', heroIdx: 4,  aiIdx: 3, hp: 1800 },
+    { id: 13, track: 'lower', stageId: 'lower_mix',      title: '極速心算道場', heroIdx: 0,  aiIdx: 3, hp: 1900 },
     { id: 14, track: 'lower', stageId: 'lower_mix',      title: '星航試煉場',   heroIdx: 11, aiIdx: 3, hp: 2000 },
     { id: 15, track: 'lower', stageId: 'lower_mix',      title: '低年級總冠軍', heroIdx: 2,  aiIdx: 4, hp: 2200, boss: true },
     // Upper 16-30
-    { id: 16, track: 'upper', stageId: 'p4_mixed',       title: '四則起點戰',   heroIdx: 13, aiIdx: 1, hp: 1300 },
+    { id: 16, track: 'upper', stageId: 'p4_mixed',       title: '四則起點戰',   heroIdx: 8,  aiIdx: 1, hp: 1300 },
     { id: 17, track: 'upper', stageId: 'p4_mixed',       title: '括號先鋒營',   heroIdx: 1,  aiIdx: 1, hp: 1400 },
     { id: 18, track: 'upper', stageId: 'p45_perim_area', title: '幾何繪圖師',   heroIdx: 4,  aiIdx: 2, hp: 1500 },
     { id: 19, track: 'upper', stageId: 'p45_perim_area', title: '面積大對決',   heroIdx: 6,  aiIdx: 2, hp: 1600 },
@@ -1863,11 +1943,11 @@
     { id: 21, track: 'upper', stageId: 'p5_decimal',     title: '小數點秘境',   heroIdx: 7,  aiIdx: 2, hp: 1600 },
     { id: 22, track: 'upper', stageId: 'p5_fraction',    title: '分數切餅屋',   heroIdx: 3,  aiIdx: 2, hp: 1700 },
     { id: 23, track: 'upper', stageId: 'p5_fraction',    title: '通分大師賽',   heroIdx: 9,  aiIdx: 3, hp: 1800 },
-    { id: 24, track: 'upper', stageId: 'p56_volume',     title: '立體積木城',   heroIdx: 14, aiIdx: 3, hp: 1800 },
+    { id: 24, track: 'upper', stageId: 'p56_volume',     title: '立體積木城',   heroIdx: 10, aiIdx: 3, hp: 1800 },
     { id: 25, track: 'upper', stageId: 'p56_volume',     title: '容積霸主關',   heroIdx: 11, aiIdx: 3, hp: 2000, boss: true },
     { id: 26, track: 'upper', stageId: 'p6_eq_pct',      title: '未知數密碼',   heroIdx: 10, aiIdx: 3, hp: 1900 },
-    { id: 27, track: 'upper', stageId: 'p6_eq_pct',      title: '百分數商場',   heroIdx: 15, aiIdx: 3, hp: 2000 },
-    { id: 28, track: 'upper', stageId: 'upper_mix',      title: '高年級大師戰', heroIdx: 12, aiIdx: 4, hp: 2100 },
+    { id: 27, track: 'upper', stageId: 'p6_eq_pct',      title: '百分數商場',   heroIdx: 1,  aiIdx: 3, hp: 2000 },
+    { id: 28, track: 'upper', stageId: 'upper_mix',      title: '高年級大師戰', heroIdx: 5,  aiIdx: 4, hp: 2100 },
     { id: 29, track: 'upper', stageId: 'upper_mix',      title: '傳說擂台賽',   heroIdx: 0,  aiIdx: 4, hp: 2200 },
     { id: 30, track: 'upper', stageId: 'upper_mix',      title: '終極數學神殿', heroIdx: 2,  aiIdx: 4, hp: 2500, boss: true }
   ];
@@ -2815,6 +2895,13 @@
         if (typeof c.bgmOn === 'boolean') AudioSys.bgmOn = c.bgmOn;
         if (typeof c.sfxOn === 'boolean') AudioSys.sfxOn = c.sfxOn;
       }
+      // Clamp hero & academy indices safely for 12-hero 3-academy roster
+      for (var hi = 0; hi < 2; hi++) {
+        if (!HEROES[config.heroes[hi]]) config.heroes[hi] = hi === 0 ? 0 : 8;
+        if (config.acadTabs[hi] !== 'fire' && config.acadTabs[hi] !== 'ice' && config.acadTabs[hi] !== 'bolt') {
+          config.acadTabs[hi] = HEROES[config.heroes[hi]].acad;
+        }
+      }
       var p = JSON.parse(localStorage.getItem('math_arena_v2_prog') || 'null');
       if (p) {
         if (p.stars) progress.stars = p.stars;
@@ -2859,219 +2946,96 @@
   for (var s = 0; s < 48; s++) starsBg.push({ x: Math.random(), y: Math.random() * 0.52, r: 0.9 + Math.random() * 2, p: Math.random() * 6.28 });
 
   function drawColosseumBackdrop(ctx, w, h, time, fever) {
-    // Deep night sky
+    var bgImg = IMG_CACHE.bg;
+    if (bgImg && bgImg.complete && bgImg.naturalWidth > 0) {
+      // High-craft cover-fit 3D fantasy colosseum backdrop
+      var iw = bgImg.naturalWidth, ih = bgImg.naturalHeight;
+      var sc = Math.max(w / iw, h / ih);
+      var dw = iw * sc, dh = ih * sc;
+      var dx = (w - dw) * 0.5;
+      var dy = (h - dh) * 0.62;
+      ctx.drawImage(bgImg, dx, dy, dw, dh);
+      if (fever) {
+        ctx.fillStyle = 'rgba(180, 20, 60, 0.24)';
+        ctx.fillRect(0, 0, w, h);
+      }
+      // Subtle twinkling overlay sparkles
+      for (var s2 = 0; s2 < 18; s2++) {
+        var st2 = starsBg[s2];
+        ctx.fillStyle = 'rgba(255, 245, 195, ' + (0.18 + 0.55 * Math.abs(Math.sin(time * 2.2 + st2.p))).toFixed(2) + ')';
+        ctx.beginPath(); ctx.arc(st2.x * w, st2.y * h * 0.65, st2.r, 0, Math.PI * 2); ctx.fill();
+      }
+      return;
+    }
+
+    // Fallback procedural backdrop while loading
     var sky = ctx.createLinearGradient(0, 0, 0, h);
-    if (fever) {
-      sky.addColorStop(0, '#2b0d2e'); sky.addColorStop(0.55, '#591a38'); sky.addColorStop(1, '#1e0f24');
-    } else {
-      sky.addColorStop(0, '#09112b'); sky.addColorStop(0.55, '#19326b'); sky.addColorStop(1, '#0e1b3d');
-    }
+    sky.addColorStop(0, '#09112b'); sky.addColorStop(0.55, '#19326b'); sky.addColorStop(1, '#0e1b3d');
     ctx.fillStyle = sky; ctx.fillRect(0, 0, w, h);
-
-    // Stars
-    for (var i = 0; i < starsBg.length; i++) {
-      var st = starsBg[i];
-      ctx.fillStyle = 'rgba(255, 248, 210, ' + (0.2 + 0.65 * Math.abs(Math.sin(time * 1.6 + st.p))).toFixed(2) + ')';
-      ctx.beginPath(); ctx.arc(st.x * w, st.y * h, st.r, 0, Math.PI * 2); ctx.fill();
-    }
-
-    // Full Moon
-    var mx = w * 0.64, my = h * 0.24, mr = Math.min(w, h) * 0.085;
-    var mg = ctx.createRadialGradient(mx, my, mr * 0.2, mx, my, mr * 2.4);
-    mg.addColorStop(0, 'rgba(255, 244, 196, 0.92)');
-    mg.addColorStop(0.35, 'rgba(255, 232, 155, 0.35)');
-    mg.addColorStop(1, 'rgba(255, 232, 155, 0)');
-    ctx.fillStyle = mg; ctx.beginPath(); ctx.arc(mx, my, mr * 2.4, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = '#fff5cc'; ctx.beginPath(); ctx.arc(mx, my, mr * 0.72, 0, Math.PI * 2); ctx.fill();
-
-    // Distant Castle Silhouette in Center
-    var floorY = h * 0.75;
-    ctx.fillStyle = '#13234d';
-    ctx.beginPath();
-    ctx.moveTo(w * 0.36, floorY);
-    ctx.lineTo(w * 0.4, floorY - h * 0.28); ctx.lineTo(w * 0.43, floorY - h * 0.28);
-    ctx.lineTo(w * 0.45, floorY - h * 0.42); ctx.lineTo(w * 0.47, floorY - h * 0.28);
-    ctx.lineTo(w * 0.5, floorY - h * 0.52); ctx.lineTo(w * 0.53, floorY - h * 0.28);
-    ctx.lineTo(w * 0.56, floorY - h * 0.38); ctx.lineTo(w * 0.58, floorY - h * 0.26);
-    ctx.lineTo(w * 0.64, floorY); ctx.closePath(); ctx.fill();
-
-    // Glowing castle windows
-    ctx.fillStyle = 'rgba(255, 215, 110, 0.75)';
-    for (var cw = 0; cw < 6; cw++) {
-      ctx.fillRect(w * (0.43 + cw * 0.028), floorY - h * (0.16 + (cw % 2) * 0.08), 4, 7);
-    }
-
-    // Left & Right Colosseum Stadium Arches + Warm/Cool Banner Pillars
-    ctx.fillStyle = 'rgba(18, 28, 60, 0.85)';
-    ctx.fillRect(0, floorY - h * 0.42, w * 0.14, h * 0.44);
-    ctx.fillRect(w * 0.86, floorY - h * 0.42, w * 0.14, h * 0.44);
-    // Warm left banner & Cool right banner
-    ctx.fillStyle = '#d9481e'; ctx.fillRect(w * 0.04, floorY - h * 0.36, w * 0.032, h * 0.22);
-    ctx.fillStyle = '#1b8cff'; ctx.fillRect(w * 0.928, floorY - h * 0.36, w * 0.032, h * 0.22);
-
-    // Dual Stadium Spotlights
-    ctx.save();
-    ctx.globalCompositeOperation = 'screen';
-    var sp1 = ctx.createRadialGradient(w * 0.23, 0, 8, w * 0.23, floorY, h * 0.85);
-    sp1.addColorStop(0, 'rgba(255, 130, 60, 0.26)'); sp1.addColorStop(1, 'rgba(255, 130, 60, 0)');
-    ctx.fillStyle = sp1; ctx.fillRect(0, 0, w, h);
-
-    var sp2 = ctx.createRadialGradient(w * 0.77, 0, 8, w * 0.77, floorY, h * 0.85);
-    sp2.addColorStop(0, 'rgba(40, 185, 255, 0.26)'); sp2.addColorStop(1, 'rgba(40, 185, 255, 0)');
-    ctx.fillStyle = sp2; ctx.fillRect(0, 0, w, h);
-    ctx.restore();
-
-    // Reflective Arena Floor
-    var fg = ctx.createLinearGradient(0, floorY, 0, h);
-    fg.addColorStop(0, '#2a417a'); fg.addColorStop(0.3, '#192954'); fg.addColorStop(1, '#0c142d');
-    ctx.fillStyle = fg;
-    ctx.beginPath();
-    ctx.moveTo(0, floorY + 8); ctx.quadraticCurveTo(w * 0.5, floorY - 12, w, floorY + 8);
-    ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.closePath(); ctx.fill();
-
-    // Glowing Arena Edge
-    ctx.strokeStyle = fever ? '#ff9d42' : 'rgba(120, 195, 255, 0.65)';
-    ctx.lineWidth = 3;
-    ctx.beginPath(); ctx.moveTo(0, floorY + 8); ctx.quadraticCurveTo(w * 0.5, floorY - 12, w, floorY + 8); ctx.stroke();
-
-    // Glowing Fighter Magic Rings on Floor
-    function drawRing(rx, col) {
-      ctx.save();
-      ctx.strokeStyle = col;
-      ctx.lineWidth = 3;
-      ctx.globalAlpha = 0.72 + Math.sin(time * 4) * 0.18;
-      ctx.beginPath(); ctx.ellipse(rx, floorY + (h - floorY) * 0.42, Math.min(72, w * 0.085), 14, 0, 0, Math.PI * 2); ctx.stroke();
-      ctx.lineWidth = 1.5;
-      ctx.beginPath(); ctx.ellipse(rx, floorY + (h - floorY) * 0.42, Math.min(54, w * 0.064), 9, 0, 0, Math.PI * 2); ctx.stroke();
-      ctx.restore();
-    }
-    drawRing(w * 0.23, '#ff9f43');
-    drawRing(w * 0.77, '#38d9ff');
   }
 
   function drawHeroSprite(ctx, cx, cy, scale, hero, side, st, time) {
     ctx.save();
     var dir = side === 0 ? 1 : -1;
-    var bob = st.winDance ? -Math.abs(Math.sin(time * 9)) * 22 : Math.sin(time * 4.2 + side * 2) * 4;
-    var lunge = (st.lunge || 0) * dir * 50;
-    var recoil = -(st.hurt || 0) * dir * 24;
-    var rot = -(st.hurt || 0) * dir * 0.22;
-    if (st.ko) { rot = -dir * 1.15; bob = 18; }
+    var bob = st.winDance ? -Math.abs(Math.sin(time * 9)) * 26 : Math.sin(time * 3.8 + side * 2) * 3.5;
+    var breathe = st.ko ? 1 : (1 + Math.sin(time * 3.8 + side * 2) * 0.022);
+    var lunge = (st.lunge || 0) * dir * 56;
+    var recoil = -(st.hurt || 0) * dir * 28;
+    var rot = -(st.hurt || 0) * dir * 0.2 + (st.lunge || 0) * dir * 0.08;
+    if (st.ko) { rot = -dir * 1.2; bob = 26; }
+
+    var img = IMG_CACHE[hero.id];
+    var drawSize = 154 * scale;
 
     ctx.translate(cx + lunge + recoil, cy + bob);
-    ctx.scale(scale, scale);
 
-    // Shadow
-    ctx.save(); ctx.translate(0, 44 - bob * 0.65);
-    ctx.fillStyle = 'rgba(0,0,0,0.36)'; ctx.beginPath(); ctx.ellipse(0, 0, 38, 10, 0, 0, Math.PI * 2); ctx.fill();
+    // Ground contact shadow
+    ctx.save();
+    ctx.translate(0, 46 * scale - bob * 0.65);
+    ctx.fillStyle = 'rgba(0, 0, 0, 0.45)';
+    ctx.beginPath(); ctx.ellipse(0, 0, 46 * scale, 12 * scale, 0, 0, Math.PI * 2); ctx.fill();
     ctx.restore();
 
-    ctx.rotate(rot); ctx.scale(dir, 1);
-
-    // Ultimate Aura
+    // Ultimate ready fiery golden aura
     if (st.energy >= 3 && !st.ko) {
       var pulse = 1 + Math.sin(time * 10) * 0.1;
-      var ag = ctx.createRadialGradient(0, -6, 12, 0, -6, 58 * pulse);
-      ag.addColorStop(0, 'rgba(255,224,90,0.6)'); ag.addColorStop(1, 'rgba(255,130,0,0)');
-      ctx.fillStyle = ag; ctx.beginPath(); ctx.arc(0, -6, 58 * pulse, 0, Math.PI * 2); ctx.fill();
+      var ag = ctx.createRadialGradient(0, -10 * scale, 14 * scale, 0, -10 * scale, 82 * scale * pulse);
+      ag.addColorStop(0, 'rgba(255, 224, 90, 0.68)');
+      ag.addColorStop(0.6, hero.proj + '55');
+      ag.addColorStop(1, 'rgba(255, 130, 0, 0)');
+      ctx.fillStyle = ag;
+      ctx.beginPath(); ctx.arc(0, -10 * scale, 82 * scale * pulse, 0, Math.PI * 2); ctx.fill();
     }
 
-    var flash = (st.hurt || 0) > 0.35;
-    ctx.lineWidth = 3; ctx.strokeStyle = '#121833';
+    ctx.rotate(rot);
+    ctx.scale(dir * (2 - breathe), breathe);
 
-    // Feet
-    ctx.fillStyle = flash ? '#fff' : hero.trim;
-    ctx.beginPath(); ctx.ellipse(-14, 34, 11, 7, 0, 0, Math.PI * 2); ctx.ellipse(14, 34, 11, 7, 0, 0, Math.PI * 2); ctx.fill();
-
-    // Torso
-    ctx.fillStyle = flash ? '#fff' : hero.body;
-    ctx.beginPath(); ctx.ellipse(0, 12, 26, 26, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
-    ctx.fillStyle = flash ? '#fff' : hero.belly;
-    ctx.beginPath(); ctx.ellipse(5, 14, 15, 17, 0, 0, Math.PI * 2); ctx.fill();
-
-    // Species / Headgear silhouette
-    if (hero.shape === 'lion') {
-      ctx.fillStyle = flash ? '#fff' : hero.trim;
-      ctx.beginPath();
-      for (var i = 0; i < 12; i++) {
-        var ang = (i / 12) * Math.PI * 2, rad = i % 2 === 0 ? 34 : 26;
-        var px = Math.cos(ang) * rad, py = -22 + Math.sin(ang) * rad;
-        if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+    if (img && img.complete && img.naturalWidth > 0) {
+      ctx.save();
+      if ((st.hurt || 0) > 0.25) {
+        ctx.filter = 'brightness(2.3) saturate(0.3)';
+      } else {
+        ctx.shadowColor = 'rgba(0, 0, 0, 0.55)';
+        ctx.shadowBlur = 14;
+        ctx.shadowOffsetY = 6;
       }
-      ctx.closePath(); ctx.fill(); ctx.stroke();
-    } else if (hero.shape === 'ears') {
-      ctx.fillStyle = flash ? '#fff' : hero.body;
-      ctx.beginPath();
-      ctx.moveTo(-20, -34); ctx.lineTo(-11, -56); ctx.lineTo(0, -40);
-      ctx.moveTo(4, -40); ctx.lineTo(15, -56); ctx.lineTo(22, -32);
-      ctx.fill(); ctx.stroke();
-    } else if (hero.shape === 'bunny') {
-      ctx.fillStyle = flash ? '#fff' : hero.body;
-      ctx.beginPath(); ctx.ellipse(-10, -52, 7, 18, -0.15, 0, Math.PI * 2); ctx.ellipse(10, -52, 7, 18, 0.15, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
-    } else if (hero.shape === 'panda') {
-      ctx.fillStyle = flash ? '#fff' : '#1f2433';
-      ctx.beginPath(); ctx.arc(-18, -42, 10, 0, Math.PI * 2); ctx.arc(16, -42, 10, 0, Math.PI * 2); ctx.fill();
-    } else if (hero.shape === 'horn') {
-      ctx.fillStyle = flash ? '#fff' : hero.accent;
-      ctx.beginPath(); ctx.moveTo(-14, -42); ctx.lineTo(-22, -58); ctx.lineTo(-4, -44); ctx.moveTo(6, -44); ctx.lineTo(22, -58); ctx.lineTo(16, -40); ctx.fill(); ctx.stroke();
-    } else if (hero.shape === 'chef') {
-      ctx.fillStyle = '#ffffff';
-      ctx.beginPath(); ctx.arc(-10, -50, 12, 0, Math.PI * 2); ctx.arc(6, -54, 14, 0, Math.PI * 2); ctx.arc(16, -48, 10, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
-    } else if (hero.shape === 'hat') {
-      ctx.fillStyle = flash ? '#fff' : hero.trim;
-      ctx.beginPath(); ctx.moveTo(-22, -40); ctx.lineTo(2, -68); ctx.lineTo(22, -40); ctx.closePath(); ctx.fill(); ctx.stroke();
-    } else if (hero.shape === 'bird') {
-      ctx.fillStyle = flash ? '#fff' : hero.trim;
-      ctx.fillRect(-20, -5, 40, 10); ctx.fillRect(-24, -2, 12, 18);
-    }
-
-    // Head
-    ctx.fillStyle = flash ? '#fff' : hero.body;
-    ctx.beginPath(); ctx.arc(0, -22, 24, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
-
-    if (hero.shape === 'panda') {
-      ctx.fillStyle = '#ff3e4d'; ctx.fillRect(-23, -36, 46, 8);
-      ctx.fillStyle = '#1f2433'; ctx.beginPath(); ctx.ellipse(-4, -22, 6, 7, -0.2, 0, Math.PI * 2); ctx.ellipse(12, -22, 6, 7, 0.2, 0, Math.PI * 2); ctx.fill();
-    } else if (hero.shape === 'visor') {
-      ctx.fillStyle = '#38d9ff'; ctx.fillRect(-10, -30, 30, 12); ctx.strokeRect(-10, -30, 30, 12);
-    }
-
-    // Eyes
-    if (st.ko) {
-      ctx.strokeStyle = '#121833'; ctx.lineWidth = 3;
-      ctx.beginPath();
-      ctx.moveTo(-6, -26); ctx.lineTo(0, -20); ctx.moveTo(0, -26); ctx.lineTo(-6, -20);
-      ctx.moveTo(9, -26); ctx.lineTo(15, -20); ctx.moveTo(15, -26); ctx.lineTo(9, -20); ctx.stroke();
-    } else if (hero.shape !== 'visor') {
-      ctx.fillStyle = hero.shape === 'panda' ? '#fff' : '#121833';
-      ctx.beginPath(); ctx.arc(-2, -22, 4, 0, Math.PI * 2); ctx.arc(13, -22, 4, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = '#fff';
-      ctx.beginPath(); ctx.arc(-1, -23.5, 1.5, 0, Math.PI * 2); ctx.arc(14, -23.5, 1.5, 0, Math.PI * 2); ctx.fill();
-    }
-
-    // Mouth / Beak
-    if (hero.shape === 'bird') {
-      ctx.fillStyle = '#ffb703';
-      ctx.beginPath(); ctx.moveTo(14, -18); ctx.lineTo(28, -14); ctx.lineTo(14, -10); ctx.closePath(); ctx.fill(); ctx.stroke();
+      ctx.drawImage(img, -drawSize * 0.5, -drawSize * 0.68, drawSize, drawSize);
+      ctx.restore();
     } else {
-      ctx.strokeStyle = '#121833'; ctx.lineWidth = 2.5;
-      ctx.beginPath();
-      if ((st.lunge || 0) > 0.2 || st.winDance) ctx.arc(8, -12, 5, 0, Math.PI * 2);
-      else ctx.arc(7, -14, 5, 0.1 * Math.PI, 0.9 * Math.PI);
-      ctx.stroke();
+      // Minimal fallback circle while image loads
+      ctx.fillStyle = hero.body;
+      ctx.beginPath(); ctx.arc(0, 0, 34 * scale, 0, Math.PI * 2); ctx.fill();
     }
 
-    // Weapon / Glove
-    ctx.fillStyle = flash ? '#fff' : hero.accent;
-    ctx.beginPath(); ctx.arc(24 + (st.lunge || 0) * 18, 8, 11, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
     ctx.restore();
 
-    // Shield Bubble
+    // Shield Energy Dome
     if (st.shieldTimer > 0 && !st.ko) {
-      ctx.save(); ctx.translate(cx + lunge + recoil, cy + bob - 4);
-      var radS = 54 * scale * (1 + Math.sin(time * 12) * 0.04);
+      ctx.save();
+      ctx.translate(cx + lunge + recoil, cy + bob - 14 * scale);
+      var radS = 74 * scale * (1 + Math.sin(time * 12) * 0.04);
       var sg = ctx.createRadialGradient(0, 0, radS * 0.35, 0, 0, radS);
-      sg.addColorStop(0, 'rgba(75,224,255,0.06)'); sg.addColorStop(0.8, 'rgba(75,224,255,0.32)'); sg.addColorStop(1, 'rgba(190,250,255,0.88)');
+      sg.addColorStop(0, 'rgba(75,224,255,0.05)'); sg.addColorStop(0.8, 'rgba(75,224,255,0.28)'); sg.addColorStop(1, 'rgba(190,250,255,0.9)');
       ctx.fillStyle = sg; ctx.beginPath(); ctx.arc(0, 0, radS, 0, Math.PI * 2); ctx.fill();
       ctx.lineWidth = 3; ctx.strokeStyle = '#8ef4ff'; ctx.stroke();
       ctx.restore();
@@ -3090,9 +3054,9 @@
     var w = window.innerWidth, h = window.innerHeight, time = now / 1000;
     drawColosseumBackdrop(homeCtx, w, h, time, false);
     var sc = Math.min(1.65, Math.max(0.85, h / 460));
-    var fy = h * 0.75 - 24 * sc;
-    drawHeroSprite(homeCtx, w * 0.17, fy, sc, HEROES[config.heroes[0]], 0, { energy: 0 }, time);
-    drawHeroSprite(homeCtx, w * 0.83, fy, sc, HEROES[config.heroes[1]], 1, { energy: 0 }, time);
+    var fy = h * 0.77 - 36 * sc;
+    drawHeroSprite(homeCtx, w * 0.20, fy, sc, HEROES[config.heroes[0]], 0, { energy: 0 }, time);
+    drawHeroSprite(homeCtx, w * 0.80, fy, sc, HEROES[config.heroes[1]], 1, { energy: 0 }, time);
     homeAnimId = requestAnimationFrame(renderHome);
   }
 
@@ -3224,31 +3188,44 @@
       arenaCtx.fillStyle = cf2.color; arenaCtx.fillRect(-cf2.w * 0.5, -cf2.h * 0.5, cf2.w, cf2.h); arenaCtx.restore();
     }
 
-    // Anime Ultimate Cut-In with Speed Lines
+    // Anime Ultimate Cut-In with Speed Lines + 3D Hero Portrait!
     if (vfx.cutIn) {
       var ci = vfx.cutIn, prog = 1 - ci.timer / ci.maxTimer;
       var aC = prog < 0.14 ? prog / 0.14 : (prog > 0.78 ? (1 - prog) / 0.22 : 1);
       arenaCtx.save();
       arenaCtx.globalAlpha = Math.max(0, Math.min(1, aC));
-      arenaCtx.fillStyle = 'rgba(8, 12, 30, 0.84)';
-      arenaCtx.fillRect(0, h * 0.18, w, h * 0.58);
+      arenaCtx.fillStyle = 'rgba(8, 12, 30, 0.86)';
+      arenaCtx.fillRect(0, h * 0.14, w, h * 0.66);
       // Speed lines
-      arenaCtx.strokeStyle = ci.color; arenaCtx.lineWidth = 2; arenaCtx.globalAlpha *= 0.45;
-      for (var sl = 0; sl < 14; sl++) {
-        var ly = h * (0.21 + sl * 0.038);
-        var lx = ((time * 1200 + sl * 170) % (w + 260)) - 260;
-        arenaCtx.beginPath(); arenaCtx.moveTo(lx, ly); arenaCtx.lineTo(lx + 180, ly); arenaCtx.stroke();
+      arenaCtx.strokeStyle = ci.color; arenaCtx.lineWidth = 2.5; arenaCtx.globalAlpha *= 0.48;
+      for (var sl = 0; sl < 15; sl++) {
+        var ly = h * (0.17 + sl * 0.04);
+        var lx = ((time * 1300 + sl * 170) % (w + 260)) - 260;
+        arenaCtx.beginPath(); arenaCtx.moveTo(lx, ly); arenaCtx.lineTo(lx + 200, ly); arenaCtx.stroke();
       }
       arenaCtx.globalAlpha = Math.max(0, Math.min(1, aC));
       arenaCtx.fillStyle = ci.color;
-      arenaCtx.fillRect(0, h * 0.18, w, 4); arenaCtx.fillRect(0, h * 0.76 - 4, w, 4);
-      arenaCtx.font = '900 ' + Math.max(24, Math.floor(h * 0.19)) + 'px ' + getComputedStyle(document.body).fontFamily;
+      arenaCtx.fillRect(0, h * 0.14, w, 4); arenaCtx.fillRect(0, h * 0.80 - 4, w, 4);
+
+      // Draw zoomed 3D hero portrait in the cut-in
+      var ciImg = ci.heroId ? IMG_CACHE[ci.heroId] : null;
+      if (ciImg && ciImg.complete && ciImg.naturalWidth > 0) {
+        var pSz = h * 0.72;
+        var slideX = (ci.side === 0 ? w * 0.16 : w * 0.84);
+        arenaCtx.save();
+        arenaCtx.translate(slideX, h * 0.48);
+        if (ci.side === 1) arenaCtx.scale(-1, 1);
+        arenaCtx.drawImage(ciImg, -pSz * 0.5, -pSz * 0.5, pSz, pSz);
+        arenaCtx.restore();
+      }
+
+      arenaCtx.font = '900 ' + Math.max(24, Math.floor(h * 0.18)) + 'px ' + getComputedStyle(document.body).fontFamily;
       arenaCtx.textAlign = 'center'; arenaCtx.textBaseline = 'middle';
       arenaCtx.strokeStyle = '#090e1f'; arenaCtx.lineWidth = 6;
-      arenaCtx.strokeText(ci.title, w * 0.5, h * 0.42);
-      arenaCtx.fillStyle = '#ffe566'; arenaCtx.fillText(ci.title, w * 0.5, h * 0.42);
+      arenaCtx.strokeText(ci.title, w * 0.5, h * 0.40);
+      arenaCtx.fillStyle = '#ffe566'; arenaCtx.fillText(ci.title, w * 0.5, h * 0.40);
       arenaCtx.font = '800 ' + Math.max(13, Math.floor(h * 0.085)) + 'px ' + getComputedStyle(document.body).fontFamily;
-      arenaCtx.fillStyle = '#ffffff'; arenaCtx.fillText(ci.sub, w * 0.5, h * 0.61);
+      arenaCtx.fillStyle = '#ffffff'; arenaCtx.fillText(ci.sub, w * 0.5, h * 0.60);
       arenaCtx.restore();
     }
 
@@ -3320,12 +3297,12 @@
     document.getElementById('pause-overlay').classList.remove('show');
     document.getElementById('fever-banner').classList.remove('show');
 
-    // Fill Top HUD
+    // Fill Top HUD with 3D Hero Portraits
     var h0 = battle.heroes[0], h1 = battle.heroes[1];
-    document.getElementById('hud-p1-av').textContent = h0.emoji;
+    document.getElementById('hud-p1-av').innerHTML = '<img src="' + ASSET_URLS[h0.id] + '" alt="' + h0.name + '">';
     document.getElementById('hud-p1-name').textContent = battle.names[0];
     document.getElementById('hud-p1-en').textContent = h0.en;
-    document.getElementById('hud-p2-av').textContent = h1.emoji;
+    document.getElementById('hud-p2-av').innerHTML = '<img src="' + ASSET_URLS[h1.id] + '" alt="' + h1.name + '">';
     document.getElementById('hud-p2-name').textContent = battle.names[1];
     document.getElementById('hud-p2-en').textContent = h1.en;
     document.getElementById('hud-stage-name').textContent = battle.stageBanner;
@@ -3618,9 +3595,9 @@
     var h = battle.heroes[side];
     AudioSys.playUlt();
     vfx.cutIn = {
-      title: h.emoji + ' ' + h.ult + ' · ' + h.ultEn,
+      title: h.ult + ' · ' + h.ultEn,
       sub: battle.names[side] + '「' + h.quote + '」',
-      color: h.proj, timer: 1.05, maxTimer: 1.05
+      color: h.proj, heroId: h.id, side: side, timer: 1.05, maxTimer: 1.05
     };
     launchProjectile(side, dmg, true);
     updatePlayerHud(side);
@@ -3733,7 +3710,7 @@
 
     setTimeout(function () {
       var winHero = battle.heroes[winnerSide];
-      document.getElementById('vic-emoji').textContent = winHero.emoji;
+      document.getElementById('vic-emoji').innerHTML = '<img src="' + ASSET_URLS[winHero.id] + '" alt="' + winHero.name + '">';
       var stEl = document.getElementById('vic-stars');
       if (battle.battleType === 'campaign' && winnerSide === 0) {
         stEl.style.display = 'block';
@@ -3912,7 +3889,7 @@
   function renderHeroPicker(side) {
     var h = HEROES[config.heroes[side]];
     var prev = document.getElementById('p' + (side + 1) + '-hero-preview');
-    prev.innerHTML = '<div class="hero-big-emo" style="background:' + h.body + '33;border-color:' + h.proj + ';">' + h.emoji + '</div>' +
+    prev.innerHTML = '<div class="hero-big-emo" style="border-color:' + h.proj + ';"><img src="' + ASSET_URLS[h.id] + '" alt="' + h.name + '"></div>' +
       '<div><div class="hero-meta-name">' + h.name + '<span class="hero-meta-en">' + h.en + '</span></div>' +
       '<div class="hero-meta-ult">⚡ 必殺：<b>' + h.ult + '</b> — ' + h.quote + '</div></div>';
 
@@ -3929,7 +3906,7 @@
       if (hr.acad !== config.acadTabs[side]) continue;
       var sel = config.heroes[side] === j ? (' sel-' + side) : '';
       rHtml += '<button class="hbtn' + sel + '" data-side="' + side + '" data-hidx="' + j + '">' +
-        '<span class="hemo">' + hr.emoji + '</span><span class="hname">' + hr.name + '</span></button>';
+        '<span class="hemo"><img src="' + ASSET_URLS[hr.id] + '" alt="' + hr.name + '"></span><span class="hname">' + hr.name + '</span></button>';
     }
     roster.innerHTML = rHtml;
   }
@@ -3957,9 +3934,10 @@
       var st = progress.stars[c.id] || 0;
       var starsStr = (st >= 1 ? '★' : '☆') + (st >= 2 ? '★' : '☆') + (st >= 3 ? '★' : '☆');
       var oppH = HEROES[c.heroIdx];
+      var emoHtml = unlocked ? ('<img src="' + ASSET_URLS[oppH.id] + '" alt="' + oppH.name + '">') : '🔒';
       html += '<button class="camp-node' + (c.boss ? ' boss' : '') + '" data-cid="' + c.id + '"' + (unlocked ? '' : ' disabled') + '>' +
         '<div class="camp-num">' + (c.boss ? '👑 BOSS ' : 'STAGE ') + c.id + '</div>' +
-        '<div class="camp-emo">' + (unlocked ? oppH.emoji : '🔒') + '</div>' +
+        '<div class="camp-emo">' + emoHtml + '</div>' +
         '<div class="camp-title">' + c.title + '</div>' +
         '<div class="camp-stars">' + (unlocked ? starsStr : '待解鎖') + '</div></button>';
     }
